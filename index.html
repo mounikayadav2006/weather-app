@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <h1>🌤 Simple Weather Application</h1>
+
+        <input type="text" id="city" placeholder="Enter city name">
+        <button onclick="getWeather()">Get Weather</button>
+    </div>
+
+    <div class="right">
+        <h2 id="cityName">City: --</h2>
+        <p id="temp">Temperature: -- °C</p>
+        <p id="condition">Condition: --</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
